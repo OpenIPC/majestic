@@ -18,3 +18,9 @@ CV applications. See [example](integration/handle_rtp.c) as reference.
 ## Plugins
 
 Experimental system for creating plugins for Majestic. See [example](https://github.com/OpenIPC/majestic-plugins) as reference.
+
+## License
+
+Majestic is closed source. It is free for personal and noncommercial use; commercial use requires a separate license, and military use is prohibited. See [LICENSE.md](LICENSE.md).
+
+The example code in `integration/` is open source under the MIT License.
